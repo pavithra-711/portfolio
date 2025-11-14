@@ -1,0 +1,22 @@
+.pavi{
+    background-color:antiquewhite;
+    background-size:cover;
+    box-sizing: border-box;
+    width:"100%";
+    box-shadow:2px;
+    margin:"100%";
+    padding: 100px;
+}
+
+.teju{
+    box-sizing: border-box;
+    margin:"100px";
+    padding:100px;
+}
+
+.body{
+    background-color:aqua;
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position-x: left;
+}
